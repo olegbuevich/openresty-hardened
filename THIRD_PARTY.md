@@ -16,7 +16,7 @@ and the list of shared libraries of that image).
 | libgcc_s (GCC runtime) | both | GPL-3.0-or-later WITH GCC-exception-3.1 (`gcc-COPYING3.txt`, `gcc-COPYING.RUNTIME.txt`) | Alpine package `libgcc`, unmodified | https://gcc.gnu.org/, Alpine aports `main/gcc` |
 | ngx_http_geoip2_module | geoip2 | BSD-2-Clause (`ngx_http_geoip2_module.txt`) | built from the release tarball | https://github.com/leev/ngx_http_geoip2_module |
 | libmaxminddb | geoip2 | Apache-2.0 (`libmaxminddb.txt`, `libmaxminddb-NOTICE.txt`) | Alpine package `libmaxminddb` | https://github.com/maxmind/libmaxminddb |
-| distroless static base (Debian 12: base-files, netbase, tzdata, ca-certificates) | both | per package, see `/usr/share/doc/*/copyright` in the image | `gcr.io/distroless/static-debian12:nonroot` | https://github.com/GoogleContainerTools/distroless |
+| distroless static base (Debian 13: base-files, netbase, media-types, tzdata, tzdata-legacy, ca-certificates) | both | per package, see `/usr/share/doc/*/copyright` in the image | `gcr.io/distroless/static-debian13:nonroot` | https://github.com/GoogleContainerTools/distroless |
 
 Alpine package sources are at https://gitlab.alpinelinux.org/alpine/aports (branch of
 the Alpine release of the official OpenResty image, version in `VERSIONS`); Alpine keeps

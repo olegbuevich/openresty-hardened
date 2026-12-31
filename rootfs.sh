@@ -24,6 +24,14 @@ tar -chf - $bins $libs $R/lualib $R/luajit/share/lua $R/luajit/share/luajit-* \
     $R/nginx/conf/win-utf | tar -xf - -C /rootfs
 find /rootfs -type f \( -name '*.so*' -o -path '*/sbin/nginx' \) ! -name 'ld-musl*' -exec strip --strip-unneeded {} +
 
+# the distroless base has a merged /usr: its /lib is a symlink to /usr/lib, and COPY cannot
+# put a directory over it
+if [ -d /rootfs/lib ]; then
+    mkdir -p /rootfs/usr/lib
+    cp -a /rootfs/lib/. /rootfs/usr/lib/
+    rm -r /rootfs/lib
+fi
+
 # the official image's command name
 mkdir -p /rootfs$R/bin
 ln -s ../nginx/sbin/nginx /rootfs$R/bin/openresty
