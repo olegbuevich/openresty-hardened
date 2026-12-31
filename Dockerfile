@@ -15,7 +15,7 @@ ARG OPENRESTY_SHA256=71d49935bdc186dafc1f4b0a8ba44dba1bf4abc8ca52d4621f2039ec8fd
 ARG GEOIP2_VERSION=3.4
 ARG GEOIP2_SHA256=ad72fc23348d715a330994984531fab9b3606e160483236737f9a4a6957d9452
 
-FROM openresty/openresty:1.31.9.1-alpine@sha256:40b124f4e477efb8c67ea997c3eef3a9b1619eef3aa3f5c394d14b68e42b564d AS openresty
+FROM openresty/openresty:1.31.9.1-alpine@sha256:604c8c67ac5531f564c4ad282a8c3bb137c5a5ecb6caefb6e4354fae9d96b637 AS openresty
 
 FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab AS distroless
 
